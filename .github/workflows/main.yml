@@ -23,10 +23,6 @@ jobs:
         run: | # 安装依赖包
           pip install -r ./requirements.txt 
           
-      
-      - name: Run main.py
-        env:
-          CHAOXING_USERNAME: ${{ secrets.CHAOXING_USERNAME }}
-          CHAOXING_PASSWORD: ${{ secrets.CHAOXING_PASSWORD }}
-          CHAOXING_COURSE_LIST: ${{ secrets.CHAOXING_COURSE_LIST }}
-        run: python main.py -u "$CHAOXING_USERNAME" -p "$CHAOXING_PASSWORD" -l "$CHAOXING_COURSE_LIST"
+     - name: Run main.py
+        run: python main.py -u 15916618753 -p Mzx158158 -l 266218635 
+
